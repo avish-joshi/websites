@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nisarga Shop | Student Marketplace</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">🌿 Nisarga Shop</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#catalog">Shop Products</a></li>
+                <li><a href="#impact">Our Impact</a></li>
+                <li><a href="#events">Events</a></li>
+            </ul>
+        </nav>
+        <div class="cart">🛒 Cart (<span id="cart-count">0</span>)</div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Student Creativity, Delivered.</h1>
+            <p>Support student entrepreneurs. Shop handmade, eco-friendly, and digital products directly from our school's brightest minds.</p>
+            <a href="#catalog" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <section id="catalog" class="container">
+        <h2>🔥 Top Student Products</h2>
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="img-placeholder" style="background:#e0f2f1;">🎨</div>
+                <h3>Custom Tote Bags</h3>
+                <p class="seller">By: EcoArts Team (Grade 10)</p>
+                <p class="price">Rs. 450</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="img-placeholder" style="background:#fff3e0;">🍪</div>
+                <h3>Organic Choco Cookies</h3>
+                <p class="seller">By: BakeBoss (Grade 9)</p>
+                <p class="price">Rs. 200</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="img-placeholder" style="background:#e3f2fd;">💻</div>
+                <h3>Custom Logo Design</h3>
+                <p class="seller">By: Pixel Perfect (Grade 12)</p>
+                <p class="price">Rs. 1000</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="impact" class="impact-section">
+        <h2>Where Your Money Goes</h2>
+        <div class="stats-grid">
+            <div class="stat">
+                <h3>50%</h3>
+                <p>School Event Fund</p>
+            </div>
+            <div class="stat">
+                <h3>30%</h3>
+                <p>Student Achievement Fund</p>
+            </div>
+            <div class="stat">
+                <h3>20%</h3>
+                <p>Charity & Community</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Nisarga Shop. Built by Students, for the Future.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
